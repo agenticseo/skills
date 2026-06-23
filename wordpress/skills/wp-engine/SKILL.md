@@ -45,6 +45,22 @@ your key or your path. Use scp legacy mode or a cat pipe:
 **No .htaccess.** It runs NGINX, so `.htaccess` is ignored. Redirects go in the
 WP Engine portal under Web Rules, or a redirect plugin.
 
+## Large uploads and remote edits
+
+**Large POST bodies get blocked by the WAF.** WP Engine's firewall rejects big
+POST payloads from some HTTP clients (a Python `requests` upload may 403 or time
+out). `curl` streams the body and is usually let through, so send large uploads
+and content payloads with it:
+
+    curl -X POST -H "Content-Type: application/json" -d @payload.json https://site.com/wp-json/endpoint
+    curl -X POST -F "file=@large-upload.zip" https://site.com/wp-json/wp/v2/media
+
+**Remote find-and-replace.** `sed -i` behaves inconsistently across platforms and
+breaks over SSH on complex patterns. Use `perl -pi -e` with hash delimiters so
+the slashes in URLs and paths don't need escaping:
+
+    ssh {install}@{install}.ssh.wpengine.net "perl -pi -e 's#https://old-site.com#https://new-site.com#g' wp-config.php"
+
 ## Cache
 
 Three layers: Varnish page cache, Memcached object cache, and CDN. Page cache
