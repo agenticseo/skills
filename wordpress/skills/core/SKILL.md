@@ -37,14 +37,14 @@ CASE statement.
 
 `post_name` uniqueness is scoped to post_type + post_parent + post_status. Two
 published pages can share a slug if their parents differ, because WordPress
-builds the URL from the parent chain. So in a city/state hierarchy you can keep
+builds the URL from the parent chain. So in a state/city hierarchy you can keep
 the same descriptive slug at every level:
 
-- `/drone-surveys/` (parent 0)
-- `/tx/drone-surveys/` (under the state page)
-- `/tx/san-antonio/drone-surveys/` (under the city page)
+- `/services/` (parent 0)
+- `/{state}/services/` (under a state page)
+- `/{state}/{city}/services/` (under a city page)
 
-All three carry `post_name = 'drone-surveys'` and all three resolve.
+All three carry `post_name = 'services'` and all three resolve.
 
 After any change to `post_name` or `post_parent`, flush:
 
