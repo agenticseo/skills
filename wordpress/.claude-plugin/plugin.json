@@ -1,0 +1,11 @@
+{
+  "name": "wordpress",
+  "description": "Operating WordPress sites as an agent: managed-host quirks (WP Engine, Cloudways, Flywheel, Kinsta), SSH file transfer when the usual tools fail, and cache purging.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ryan Howard",
+    "email": "ryan@completeseo.com"
+  },
+  "homepage": "https://github.com/agenticseo/skills",
+  "license": "MIT"
+}

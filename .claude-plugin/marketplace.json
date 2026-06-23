@@ -5,5 +5,11 @@
     "email": "ryan@completeseo.com"
   },
   "description": "Agentic SEO skills for Claude Code. The full stack of getting a business found and converting it.",
-  "plugins": []
+  "plugins": [
+    {
+      "name": "wordpress",
+      "source": "./wordpress",
+      "description": "Operating WordPress sites as an agent: managed-host quirks, SSH file transfer, and cache purging."
+    }
+  ]
 }
