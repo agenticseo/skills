@@ -1,0 +1,11 @@
+{
+  "name": "chatgpt-sites",
+  "description": "Deploying to ChatGPT Sites (*.chatgpt.site): the Vinext structure the platform actually serves, the publish pipeline, and why 'deployment succeeded' can still 404.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ryan Howard",
+    "email": "ryan@completeseo.com"
+  },
+  "homepage": "https://github.com/agenticseo/skills",
+  "license": "MIT"
+}

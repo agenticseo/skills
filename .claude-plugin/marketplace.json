@@ -10,6 +10,11 @@
       "name": "wordpress",
       "source": "./wordpress",
       "description": "Operating WordPress sites as an agent: managed-host quirks, SSH file transfer, and cache purging."
+    },
+    {
+      "name": "chatgpt-sites",
+      "source": "./chatgpt-sites",
+      "description": "Deploying to ChatGPT Sites (*.chatgpt.site): the Vinext structure the platform actually serves, the publish pipeline, and why 'deployment succeeded' can still 404."
     }
   ]
 }
